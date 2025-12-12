@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Create Campaign — BrightLeap</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">BrightLeap</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="createCompaign.html">Create Campaign</a>
+      <a href="progress.html">Progress</a>
+      <a href="myDonation.html">My Donations</a>
+      <a href="createAccount.html">Sign up</a>
+      <a href="login.html" id="login-link">Login</a>
+      <button id="logoutBtn" class="btn small hidden">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <h1>Create Campaign</h1>
+    <form id="createCampaignForm" class="card">
+      <div class="form-row">
+        <label for="campTitle">Title</label>
+        <input id="campTitle" required />
+      </div>
+      <div class="form-row">
+        <label for="campImage">Image URL</label>
+        <input id="campImage" placeholder="https://example.com/img.jpg" />
+      </div>
+      <div class="form-row">
+        <label for="campDesc">Description</label>
+        <textarea id="campDesc" rows="5" required></textarea>
+      </div>
+      <div class="form-row">
+        <label for="campGoal">Goal Amount (INR)</label>
+        <input id="campGoal" type="number" min="1" required />
+      </div>
+      <div class="form-row">
+        <button type="submit" class="btn">Create Campaign</button>
+      </div>
+      <div id="createMessage" class="form-message"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

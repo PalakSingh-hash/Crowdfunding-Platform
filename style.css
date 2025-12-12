@@ -1,0 +1,229 @@
+* { box-sizing: border-box; margin:0; padding:0; }
+html,body {
+  height:100%;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #0b0b0b;
+  color: #f6f6f6;
+}
+
+a { color: #ff4d4d; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+
+.site-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 12px 18px;
+  background: linear-gradient(180deg, #0b0b0b, #111);
+  border-bottom: 1px solid rgba(255,0,0,0.06);
+  position: sticky;
+  top:0;
+  z-index: 20;
+}
+
+
+.brand {
+  font-weight:700;
+  color:#ff3b3b;
+  font-size:20px;
+  letter-spacing:0.6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand img {
+  height: 26px;
+  width: auto;
+}
+
+
+.site-header nav {
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+.site-header nav a {
+  color:#ddd;
+  padding:6px 8px;
+  border-radius:6px;
+  font-size:14px;
+}
+.site-header nav a:hover {
+  background: rgba(255,0,0,0.06);
+  color:#fff;
+}
+
+.btn {
+  background: linear-gradient(90deg,#ff3b3b,#b80d0d);
+  border:none;
+  color:white;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  box-shadow: 0 4px 10px rgba(184,13,13,0.15);
+}
+.btn.small {
+  padding:6px 8px;
+  font-size:13px;
+  border-radius:6px;
+}
+.btn:active { transform: translateY(1px); }
+
+
+.container { max-width:1100px; margin: 28px auto; padding: 0 16px; }
+.container.narrow { max-width:720px; }
+h1 { margin-bottom:14px; color:#fff; }
+
+
+.card {
+  background: #0f0f0f;
+  border: 1px solid rgba(255,0,0,0.06);
+  padding:16px;
+  border-radius:10px;
+}
+.form-row {
+  margin-bottom:12px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.form-row label {
+  font-size:13px;
+  color:#ddd;
+}
+input, textarea, select {
+  background: #070707;
+  color:#fff;
+  border:1px solid rgba(255,255,255,0.06);
+  padding:10px;
+  border-radius:8px;
+}
+input::placeholder, textarea::placeholder { color: #888; }
+.form-message { margin-top:6px; }
+.form-message.error { color:#ff6b6b; }
+.form-message.success { color:#7fff8a; }
+
+.campaigns-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap:16px;
+}
+.campaign-card {
+  background: linear-gradient(180deg,#0f0f0f,#0b0b0b);
+  border-radius:10px;
+  overflow:hidden;
+  border:1px solid rgba(255,0,0,0.05);
+  display:flex;
+  flex-direction:column;
+}
+
+
+.campaign-image img {
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  background:#111;
+  display:block;
+  padding:8px;
+}
+
+.campaign-body {
+  padding:12px 14px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.campaign-body h3 { margin:0; color:#fff; }
+.muted { color:#bfbfbf; }
+.small { font-size:13px; }
+.meta {
+  display:flex;
+  justify-content:space-between;
+  color:#ddd;
+  font-weight:600;
+}
+
+
+.progress-bar-outer {
+  height:10px;
+  background: rgba(255,255,255,0.04);
+  border-radius:999px;
+  overflow:hidden;
+  margin-top:8px;
+}
+.progress-bar-inner {
+  height:100%;
+  background: linear-gradient(90deg,#ff3b3b,#b80d0d);
+  width:0%;
+}
+
+
+.card-actions {
+  display:flex;
+  gap:8px;
+  justify-content:flex-end;
+}
+
+
+.empty-state {
+  padding:20px;
+  text-align:center;
+  color:#bbb;
+  background:transparent;
+  border:1px dashed rgba(255,255,255,0.03);
+  border-radius:8px;
+}
+
+
+.donation-list {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.donation-item {
+  padding:10px;
+  border-radius:8px;
+  background: rgba(255,255,255,0.01);
+  border:1px solid rgba(255,255,255,0.02);
+}
+
+
+.modal {
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(5,5,5,0.6);
+  z-index:50;
+}
+.modal-content {
+  width:100%;
+  max-width:420px;
+  background:#0e0e0e;
+  padding:18px;
+  border-radius:10px;
+  position:relative;
+  border:1px solid rgba(255,0,0,0.06);
+}
+.modal .close {
+  position:absolute;
+  right:10px;
+  top:8px;
+  border:none;
+  background:transparent;
+  color:#fff;
+  font-size:18px;
+  cursor:pointer;
+}
+
+
+.hidden { display:none !important; }
+
+
+@media (max-width:540px) {
+  .site-header { padding:10px; }
+  .campaign-image img { height:auto; }
+}

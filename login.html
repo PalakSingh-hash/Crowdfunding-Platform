@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Login — BrightLeap</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">BrightLeap</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="createCompaign.html">Create Campaign</a>
+      <a href="progress.html">Progress</a>
+      <a href="myDonation.html">My Donations</a>
+      <a href="createAccount.html">Sign up</a>
+      <a href="login.html" id="login-link">Login</a>
+      <button id="logoutBtn" class="btn small hidden">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <h1>Login</h1>
+    <form id="loginForm" class="card">
+      <div class="form-row">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" type="email" required />
+      </div>
+      <div class="form-row">
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" type="password" required />
+      </div>
+      <div class="form-row">
+        <button type="submit" class="btn">Login</button>
+      </div>
+      <div id="loginMessage" class="form-message"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

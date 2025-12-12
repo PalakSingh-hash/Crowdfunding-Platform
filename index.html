@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ImpactTogether — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.png" alt="IT Logo" class="brand-logo">
+      <span>ImpactTogether</span>
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="createCompaign.html">Create Campaign</a>
+      <a href="progress.html">Progress</a>
+      <a href="myDonation.html">My Donations</a>
+      <a href="createAccount.html">Sign up</a>
+      <a href="login.html" id="login-link">Login</a>
+      <button id="logoutBtn" class="btn small hidden">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Active Campaigns</h1>
+    <div id="campaignsList" class="campaigns-grid"></div>
+
+    <div id="noCampaigns" class="empty-state hidden">
+      No campaigns yet. <a href="createCompaign.html">Create the first campaign</a>.
+    </div>
+  </main>
+
+ 
+  <div id="donateModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" id="closeDonate">✕</button>
+      <h2 id="donateModalTitle">Donate</h2>
+      <form id="donateForm">
+        <div class="form-row">
+          <label>Payment Mode</label>
+          <select id="paymentMode" required>
+            <option value="">Select payment mode</option>
+            <option>UPI</option>
+            <option>Card</option>
+            <option>Netbanking</option>
+            <option>Cash</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>Amount (INR)</label>
+          <input id="donateAmount" type="number" min="1" placeholder="Enter amount" required />
+        </div>
+        <input type="hidden" id="donateCampaignId" />
+        <div class="form-row">
+          <button type="submit" class="btn">Donate</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

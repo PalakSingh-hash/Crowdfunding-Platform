@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Progress Tracking — BrightLeap</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">BrightLeap</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="createCompaign.html">Create Campaign</a>
+      <a href="progress.html">Progress</a>
+      <a href="myDonation.html">My Donations</a>
+      <a href="createAccount.html">Sign up</a>
+      <a href="login.html" id="login-link">Login</a>
+      <button id="logoutBtn" class="btn small hidden">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Campaign Progress</h1>
+    <div id="progressList" class="campaigns-grid"></div>
+    <div id="noProgress" class="empty-state hidden">No campaigns yet.</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
